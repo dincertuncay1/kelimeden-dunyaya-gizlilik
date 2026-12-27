@@ -19,8 +19,8 @@
 
 <h2>Kısaca</h2>
 <ul>
-  <li>Oyunda üyelik yok; e-posta adresi, telefon numarası ya da şifre istemeyiz.</li>
-  <li>Oyuncu adın ve ilerlemen telefonunda saklanır. Bize gönderilmez; bu bilgileri tutan bir sunucumuz yok.</li>
+  <li>Oyun giriş yapmadan oynanır. Google ile giriş isteğe bağlıdır; telefon numarası ya da şifre istemeyiz.</li>
+  <li>Giriş yapmazsan oyuncu adın ve ilerlemen yalnızca telefonunda saklanır, bize gönderilmez. Giriş yaparsan bir kopyası hesabında da saklanır.</li>
   <li>Oyunda Google AdMob reklamları gösterilir. Google bunun için cihazından bazı veriler toplar.</li>
 </ul>
 
@@ -32,7 +32,16 @@
   <li>aynı telefonda yarışırken yazılan oyuncu adları,</li>
   <li>meydan okumalar ve bunlardaki oyuncu adları ile sonuçlar.</li>
 </ul>
-<p>Bu kayıt Google hesabına yedeklenmez ve yeni telefona aktarılmaz. Gerçek adını yazman gerekmez.</p>
+<p>Giriş yapmazsan bu kayıt yedeklenmez ve yeni telefona aktarılmaz. Gerçek adını yazman gerekmez.</p>
+
+<h2>Google ile giriş (isteğe bağlı)</h2>
+<p>Giriş yaparsan ilerlemeni telefon değiştirdiğinde de sürdürebilmen için şunlar internette saklanır:</p>
+<ul>
+  <li>Google hesabının e-posta adresi, adı, profil resminin bağlantısı ve hesabını tanıyan bir kimlik numarası. Google şifreni görmeyiz.</li>
+  <li>Yukarıda "Telefonunda saklanan bilgiler" altında sayılanların bir kopyası; yarışlarda ve meydan okumalarda yazılan oyuncu adları da buna dahildir.</li>
+</ul>
+<p>Bu bilgileri bizim adımıza Google'ın Firebase hizmeti saklar. Oyun kaydın Avrupa'daki bir veritabanında durur; giriş bilgilerin Amerika Birleşik Devletleri'nde işlenir. Google, güvenlik için giriş sırasında IP adresini ve cihazının yazılım bilgisini de işler. Veriler şifreli bağlantıyla iletilir ve şifreli saklanır.</p>
+<p>Bu bilgileri yalnızca giriş ve ilerlemeni saklamak için kullanırız; reklam için kullanmaz, satmayız. Diğer oyuncular göremez. Ayrıntılar: <a href="https://firebase.google.com/support/privacy">Firebase'de gizlilik ve güvenlik</a>.</p>
 
 <h2>Meydan okuma, paylaşım ve pano</h2>
 <p>Bir meydan okuma ya da sonuç, sen kopyalayıp gönderirsen başkasına ulaşır. Meydan okuma mesajı oyuncu adını ve sonuçlarını içerir. Mesajı hangi uygulamayla, kime göndereceğini sen seçersin.</p>
@@ -59,10 +68,18 @@
 <h2>Saklama süresi ve silme</h2>
 <ul>
   <li>Oyun kaydı, sen silene kadar telefonunda kalır. Oyunu kaldırarak ya da Android ayarlarından oyunun verilerini temizleyerek silebilirsin.</li>
-  <li>Kayıtların bizde bulunmadığı için bunları senin yerine silemeyiz.</li>
+  <li>Giriş yaptıysan hesabındaki bilgiler, sen hesabını silene kadar saklanır. Çıkış yapmak hesabını silmez.</li>
+  <li>Giriş yapmadıysan kayıtların bizde bulunmaz; bunları senin yerine silemeyiz.</li>
   <li>Google'ın topladığı verilerin saklanma süresini Google belirler; ayrıntılar Google Gizlilik Politikası'ndadır.</li>
   <li>Başkasına gönderdiğin meydan okuma mesajları, alıcının cihazında kalabilir.</li>
 </ul>
+
+<h2 id="hesap-silme">Kelimeden Dünyaya hesabını silme</h2>
+<ul>
+  <li><strong>Oyundan:</strong> Sol üstteki oyuncu simgesine dokun, "Hesabı sil" düğmesine bas ve onayla.</li>
+  <li><strong>Oyun yüklü değilse:</strong> Giriş yaptığın Google hesabının adresinden <a href="mailto:dincer.tuncay1@gmail.com?subject=Kelimeden%20D%C3%BCnyaya%20hesap%20silme">dincer.tuncay1@gmail.com</a> adresine "Kelimeden Dünyaya hesabımı silin" yaz. En geç 30 gün içinde sileriz.</li>
+</ul>
+<p>Hesabınla birlikte e-posta adresin, adın, profil resmi bağlantın ve internetteki oyun kaydın silinir. Google, giriş bilgilerini yedeklerinden en geç 180 gün içinde, IP kayıtlarını birkaç hafta içinde kaldırır. Telefonundaki oyun kaydı ve Google hesabın silinmez.</p>
 
 <h2>Çocuklar</h2>
 <p>Oyun 13 yaş ve üstü için hazırlanmıştır; 13 yaşından küçük çocuklara yönelik değildir.</p>
